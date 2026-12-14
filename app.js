@@ -1,4 +1,28 @@
-// 1. Before/After Comparison Slider (Yamaha Jog R)
+// 1. Scroll progress bar
+const progressBar = document.getElementById('scroll-progress');
+window.addEventListener('scroll', () => {
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+  if (progressBar) progressBar.style.width = `${pct}%`;
+}, { passive: true });
+
+// 2. Scroll reveal animations
+const reveals = document.querySelectorAll('.reveal');
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach((el) => io.observe(el));
+} else {
+  reveals.forEach((el) => el.classList.add('in-view'));
+}
+
+// 3. Before/After Comparison Slider (Yamaha Jog R)
 document.querySelectorAll('[data-compare]').forEach((stage) => {
   const range = stage.querySelector('.compare-range');
   const overlay = stage.querySelector('.compare-overlay');
@@ -14,7 +38,7 @@ document.querySelectorAll('[data-compare]').forEach((stage) => {
   update(range.value);
 });
 
-// 2. Lightbox Modal
+// 4. Lightbox Modal
 const lightbox = document.getElementById('lightbox');
 const lbImg = document.getElementById('lightbox-img');
 const lbCaption = document.getElementById('lightbox-caption');
@@ -43,18 +67,17 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
 });
 
-// Static lightbox triggers
 document.querySelectorAll('[data-lightbox]').forEach((el) => {
   el.addEventListener('click', () => {
     openLightbox(el.dataset.lightbox, el.dataset.caption || '');
   });
 });
 
-// 3. 1:1 Modeling Card View Switchers (Hero / Close-Up / Reference)
-document.querySelectorAll('[data-switcher]').forEach((card) => {
-  const img = card.querySelector('.switcher-img');
-  const tabs = card.querySelectorAll('.tab-pill');
-  const zoomBtn = card.querySelector('[data-zoom-current]');
+// 5. 1:1 Modeling View Switchers (Hero / Close-Up / Reference)
+document.querySelectorAll('[data-switcher]').forEach((item) => {
+  const img = item.querySelector('.switcher-img');
+  const tabs = item.querySelectorAll('.seg-btn');
+  const zoomBtn = item.querySelector('[data-zoom-current]');
   let currentCap = tabs[0]?.dataset.cap || img.alt;
 
   tabs.forEach((tab) => {
@@ -64,8 +87,7 @@ document.querySelectorAll('[data-switcher]').forEach((card) => {
       img.src = tab.dataset.src;
       currentCap = tab.dataset.cap || tab.textContent;
       img.alt = currentCap;
-      const isRef = /reference/i.test(tab.textContent);
-      img.classList.toggle('fit-contain', isRef);
+      img.classList.toggle('fit-contain', tab.dataset.ref === 'true');
     });
   });
 
@@ -74,7 +96,7 @@ document.querySelectorAll('[data-switcher]').forEach((card) => {
   if (zoomBtn) zoomBtn.addEventListener('click', openCurrent);
 });
 
-// 4. Phoenix 3-Style Video & Still Switcher
+// 6. Phoenix 3-Style Video & Still Switcher
 const phoenixPanel = document.getElementById('phoenix-panel');
 if (phoenixPanel) {
   const vid = document.getElementById('phoenix-video');
@@ -108,7 +130,7 @@ if (phoenixPanel) {
   still.addEventListener('click', () => openLightbox(still.src, stillCap));
 }
 
-// 5. UI Suite Switcher
+// 7. UI Suite Switcher with subtle crossfade
 const uiTabs = document.querySelectorAll('[data-ui-src]');
 const uiImg = document.getElementById('ui-preview-img');
 const uiTitle = document.getElementById('ui-preview-title');
@@ -122,11 +144,15 @@ if (uiImg && uiTabs.length) {
     tab.addEventListener('click', () => {
       uiTabs.forEach((t) => t.classList.remove('active'));
       tab.classList.add('active');
-      uiImg.src = tab.dataset.uiSrc;
-      activeTitle = tab.dataset.uiTitle;
-      uiImg.alt = activeTitle;
-      uiTitle.textContent = activeTitle;
-      uiDesc.textContent = tab.dataset.uiDesc;
+      uiImg.style.opacity = '0.35';
+      setTimeout(() => {
+        uiImg.src = tab.dataset.uiSrc;
+        activeTitle = tab.dataset.uiTitle;
+        uiImg.alt = activeTitle;
+        uiTitle.textContent = activeTitle;
+        uiDesc.textContent = tab.dataset.uiDesc;
+        uiImg.style.opacity = '1';
+      }, 110);
     });
   });
 

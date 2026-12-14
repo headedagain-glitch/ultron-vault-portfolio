@@ -3,123 +3,144 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Ultron Vault — Roblox Production Portfolio</title>
-  <meta name="description" content="Curated showcase of high-fidelity 1:1 3D models, multi-style modeling, R15 animations, semi 1:1 motion tracking, 1:1 VFX, cutscenes, game UI, and Roblox Luau systems." />
+  <title>Roblox 3D, VFX, UI &amp; Systems — Production Portfolio</title>
+  <meta name="description" content="Paid Roblox production portfolio: 1:1 3D modeling, multi-style characters, R15 animations, semi 1:1 motion tracking, 1:1 Studio VFX, cutscenes, game UI, and strict Luau systems. Minimum $30–$50." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Navigation -->
+  <!-- Subtle ambient canvas & scroll progress -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Minimal floating header -->
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand">
-        <span class="brand-dot"></span>
-        <span>THE ULTRON VAULT</span>
+        <span class="brand-pulse"></span>
+        <span>PRODUCTION ARCHIVE</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#modeling">1:1 Modeling</a>
         <a href="#animations">Animations</a>
-        <a href="#vfx">1:1 VFX &amp; Cutscenes</a>
-        <a href="#ui">Game UI</a>
-        <a href="#coding">Coding &amp; Genres</a>
+        <a href="#vfx">1:1 VFX</a>
+        <a href="#ui">UI Suite</a>
+        <a href="#coding">Luau Systems</a>
+        <a href="#commissions" class="nav-cta">Paid · $30–$50+</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero -->
+    <!-- Cinematic Editorial Hero -->
     <section class="hero">
-      <div class="hero-glow" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow">CURATED PRODUCTION SHOWCASE</div>
-          <h1>End-to-End Roblox <span class="gradient-text">Art, VFX &amp; Systems</span></h1>
-          <p class="lead">
-            A hand-picked archive of the highest-quality builds produced by the Ultron Vault — spanning 1:1 reference replicas, multi-style character pipelines, R15 animations, semi 1:1 motion capture, Studio-native VFX, cutscenes, game UI, and server-authoritative Luau engines.
-          </p>
-          <div class="capability-pills">
-            <span>1:1 Modeling</span>
-            <span>Multi-Style 3D</span>
-            <span>R15 Animations</span>
-            <span>Semi 1:1 Motion</span>
-            <span>1:1 VFX</span>
-            <span>Cutscenes</span>
-            <span>Game UI</span>
-            <span>Strict Luau Coding</span>
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <div class="status-line">
+            <span class="status-dot"></span>
+            <span>PAID COMMISSIONS OPEN · MIN $30–$50 USD</span>
           </div>
+          <h1>
+            Roblox <span class="gradient-text">1:1 Art, VFX</span><br />
+            &amp; Full-Game Systems.
+          </h1>
+          <p class="lead">
+            Reference-accurate 3D models, multi-style rigs, R15 &amp; motion-tracked animations, frame-timed Studio VFX, cutscenes, game UI, and server-authoritative Luau engineering.
+          </p>
           <div class="hero-actions">
-            <a href="#modeling" class="btn btn-primary">Explore Showcase</a>
-            <a href="#vfx" class="btn btn-ghost">Watch VFX &amp; Anim Reels</a>
+            <a href="#modeling" class="btn btn-primary">Explore the Work</a>
+            <a href="#commissions" class="btn btn-outline">Pricing &amp; Minimums</a>
+          </div>
+
+          <div class="metrics-row">
+            <div class="metric">
+              <strong>$30–$50</strong>
+              <span>Minimum Paid Rate</span>
+            </div>
+            <div class="metric">
+              <strong>6 Replicas</strong>
+              <span>1:1 Reference Builds</span>
+            </div>
+            <div class="metric">
+              <strong>Studio + Cycles</strong>
+              <span>Native VFX &amp; Cutscenes</span>
+            </div>
+            <div class="metric">
+              <strong>25 Genres</strong>
+              <span>14 Full Luau Engines</span>
+            </div>
           </div>
         </div>
 
-        <div class="hero-mosaic">
-          <button class="mosaic-card tall" data-lightbox="assets/img/staff_hero.jpg" data-caption="Staff Monster — 1:1 Realistic PBR Horror Replica">
+        <!-- Frameless floating visual stage -->
+        <div class="hero-stage reveal">
+          <figure class="stage-piece piece-main" data-lightbox="assets/img/staff_hero.jpg" data-caption="Staff Monster — 1:1 Realistic PBR Horror Replica">
             <img src="assets/img/staff_hero.jpg" alt="Staff Monster 1:1 Realistic PBR Render" />
-            <span class="mosaic-tag">1:1 PBR Horror</span>
-          </button>
-          <button class="mosaic-card" data-lightbox="assets/img/voidfox_close.jpg" data-caption="Void Fox — 1:1 Lihfolk Stud-Voxel Creature (Roblox-Ready ≤20k tris)">
+            <figcaption>1:1 PBR Horror</figcaption>
+          </figure>
+          <figure class="stage-piece piece-top" data-lightbox="assets/img/voidfox_close.jpg" data-caption="Void Fox — 1:1 Stud-Voxel Creature (Roblox-Ready ≤20k tris)">
             <img src="assets/img/voidfox_close.jpg" alt="Void Fox Stud-Voxel Render" />
-            <span class="mosaic-tag">Stud-Voxel 1:1</span>
-          </button>
-          <button class="mosaic-card" data-lightbox="assets/img/waterdragon_hero.jpg" data-caption="Water Dragon — 1:1 Stylized Underwater SDF Sculpt">
+            <figcaption>Stud-Voxel 1:1</figcaption>
+          </figure>
+          <figure class="stage-piece piece-bottom" data-lightbox="assets/img/waterdragon_hero.jpg" data-caption="Water Dragon — 1:1 Stylized Underwater Sculpt">
             <img src="assets/img/waterdragon_hero.jpg" alt="Water Dragon Underwater Render" />
-            <span class="mosaic-tag">Stylized Sculpt</span>
-          </button>
+            <figcaption>Stylized Sculpt</figcaption>
+          </figure>
         </div>
       </div>
 
-      <div class="container stats-strip">
-        <div class="stat">
-          <strong>6</strong>
-          <span>1:1 Reference Replicas</span>
-        </div>
-        <div class="stat">
-          <strong>3 Styles</strong>
-          <span>Voxel · Low-Poly · PBR</span>
-        </div>
-        <div class="stat">
-          <strong>Studio + Cycles</strong>
-          <span>1:1 VFX &amp; Cutscenes</span>
-        </div>
-        <div class="stat">
-          <strong>7 Screens</strong>
-          <span>Complete Game UI Suite</span>
-        </div>
-        <div class="stat">
-          <strong>25 Genres</strong>
-          <span>14 Full Luau Blueprints</span>
+      <!-- Kinetic capability marquee -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>1:1 MODELING</span><i>•</i>
+          <span>REGULAR &amp; MULTI-STYLE 3D</span><i>•</i>
+          <span>R15 ANIMATIONS</span><i>•</i>
+          <span>SEMI 1:1 MOTION TRACKING</span><i>•</i>
+          <span>1:1 ROBLOX STUDIO VFX</span><i>•</i>
+          <span>CUTSCENES</span><i>•</i>
+          <span>GAME UI &amp; HUD</span><i>•</i>
+          <span>STRICT LUAU SYSTEMS</span><i>•</i>
+          <span>PAID COMMISSIONS · MIN $30–$50</span><i>•</i>
+          <span>1:1 MODELING</span><i>•</i>
+          <span>REGULAR &amp; MULTI-STYLE 3D</span><i>•</i>
+          <span>R15 ANIMATIONS</span><i>•</i>
+          <span>SEMI 1:1 MOTION TRACKING</span><i>•</i>
+          <span>1:1 ROBLOX STUDIO VFX</span><i>•</i>
+          <span>CUTSCENES</span><i>•</i>
+          <span>GAME UI &amp; HUD</span><i>•</i>
+          <span>STRICT LUAU SYSTEMS</span><i>•</i>
+          <span>PAID COMMISSIONS · MIN $30–$50</span><i>•</i>
         </div>
       </div>
     </section>
 
-    <!-- Section 1: 1:1 Modeling -->
+    <!-- Section 01: 1:1 Modeling -->
     <section id="modeling" class="section">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="eyebrow">01 / REFERENCE-TO-3D PIPELINE</div>
-            <h2>1:1 Modeling Showcase</h2>
-          </div>
-          <p class="section-sub">
-            Exact silhouette, material, and lighting fidelity from single photos or turnaround sheets. Switch between renders and original references on every build, or click any image to inspect full-res.
-          </p>
+        <div class="section-header reveal">
+          <span class="sec-index">01 / REFERENCE-TO-3D</span>
+          <h2>1:1 Modeling</h2>
+          <p>Exact silhouette, surface, and lighting fidelity from a single photo or turnaround sheet. Flip any piece between final render and reference, or click to inspect full-res.</p>
         </div>
 
-        <!-- Featured Interactive Slider: Yamaha Jog R -->
-        <article class="featured-compare">
+        <!-- Frameless Interactive Before/After Showcase: Yamaha Jog R -->
+        <div class="split-feature reveal">
           <div class="compare-stage" data-compare>
-            <img class="compare-img compare-base" src="assets/img/jog_render.jpg" alt="Yamaha Jog R 3D Class-A Replica" />
+            <img class="compare-img" src="assets/img/jog_render.jpg" alt="Yamaha Jog R 3D Class-A Replica" />
             <div class="compare-overlay">
               <img class="compare-img" src="assets/img/jog_ref.jpg" alt="Yamaha Jog R Original Photo Reference" />
             </div>
-            <span class="compare-badge badge-left">ORIGINAL PHOTO</span>
-            <span class="compare-badge badge-right">3D CLASS-A REPLICA</span>
+            <span class="float-label left">ORIGINAL PHOTO</span>
+            <span class="float-label right">3D CLASS-A REPLICA</span>
             <div class="compare-divider" aria-hidden="true">
               <div class="compare-handle">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
                   <path d="M8 7l-5 5 5 5M16 7l5 5-5 5" />
                 </svg>
               </div>
@@ -127,111 +148,107 @@
             <input type="range" class="compare-range" min="0" max="100" value="50" aria-label="Drag to compare original photo and 3D replica" />
           </div>
 
-          <div class="featured-info">
-            <div class="badge-row">
-              <span class="badge accent">Featured 1:1 Replica</span>
-              <span class="badge">Single Photo → 3D</span>
-              <span class="badge">Class-A Splines</span>
-            </div>
-            <h3>Yamaha Jog R — Single-Photo Vehicle Replica</h3>
+          <div class="split-meta">
+            <span class="tag-line">SINGLE PHOTO → 3D · CLASS-A SPLINES</span>
+            <h3>Yamaha Jog R</h3>
             <p>
-              Reconstructed from a single outdoor photograph using Class-A spline surfaces, camera &amp; steering solver, constrained-triangulation panels, ray-cast vector decals (Michelin, Yamaha, Pirelli), and GPU clearcoat lookdev.
+              Rebuilt from one outdoor photograph using Class-A spline panels, camera &amp; steering solver, ray-cast vector decals (Michelin, Yamaha, Pirelli), and clearcoat lookdev. Drag the handle to compare pixel-for-pixel.
             </p>
-            <div class="featured-actions">
-              <button class="btn btn-secondary" data-lightbox="assets/img/jog_multiview.jpg" data-caption="Yamaha Jog R — 4-View Multiview Render (CVT, Taillight, Front Optics, Right Side)">
-                View 4-Angle Multiview
+            <div class="inline-actions">
+              <button class="text-btn" data-lightbox="assets/img/jog_multiview.jpg" data-caption="Yamaha Jog R — 4-View Multiview Render">
+                Inspect 4-Angle Multiview <span>→</span>
               </button>
-              <button class="btn btn-ghost" data-lightbox="assets/img/jog_render.jpg" data-caption="Yamaha Jog R — Full-Res Camera-Matched Render">
-                Inspect Full-Res Render
+              <button class="text-btn muted-btn" data-lightbox="assets/img/jog_render.jpg" data-caption="Yamaha Jog R — Full-Res Camera-Matched Render">
+                Full-Res Render <span>⤢</span>
               </button>
             </div>
           </div>
-        </article>
+        </div>
 
-        <!-- 1:1 Modeling Grid -->
-        <div class="cards-grid">
+        <!-- Frameless Editorial Showcase Rows -->
+        <div class="editorial-gallery">
           <!-- Staff Monster -->
-          <article class="work-card" data-switcher>
-            <div class="card-media">
-              <img class="switcher-img" src="assets/img/staff_hero.jpg" alt="Staff Monster 1:1 PBR Horror" data-lightbox-dynamic />
-              <span class="media-badge">Realistic PBR · SDF Sculpt</span>
-              <button class="zoom-btn" aria-label="Inspect full resolution" data-zoom-current>⤢</button>
+          <article class="gallery-item reveal" data-switcher>
+            <div class="gallery-frame tall-frame">
+              <img class="switcher-img" src="assets/img/staff_hero.jpg" alt="Staff Monster 1:1 PBR Horror" />
+              <span class="frame-tag">Realistic PBR · SDF Sculpt</span>
+              <button class="zoom-pill" aria-label="Zoom Staff Monster" data-zoom-current>⤢</button>
             </div>
-            <div class="card-body">
-              <div class="switcher-tabs" role="tablist">
-                <button class="tab-pill active" data-src="assets/img/staff_hero.jpg" data-cap="Staff Monster — Realistic PBR Hero Render">Hero Render</button>
-                <button class="tab-pill" data-src="assets/img/staff_ref.jpg" data-cap="Staff Monster — Original Turnaround Reference">Reference Sheet</button>
+            <div class="gallery-info">
+              <div class="switcher-bar">
+                <button class="seg-btn active" data-src="assets/img/staff_hero.jpg" data-cap="Staff Monster — Realistic PBR Hero Render">Hero</button>
+                <button class="seg-btn" data-src="assets/img/staff_ref.jpg" data-cap="Staff Monster — Original Turnaround Reference" data-ref="true">Reference</button>
               </div>
               <h3>Staff Monster</h3>
-              <p>Realistic flesh, tattered STAFF work jacket, cloth folds, and vertical-jaw anatomy sculpted as distance fields with camera-matched horror lighting.</p>
+              <p>Realistic flesh, tattered STAFF work jacket, cloth folds, and vertical-jaw anatomy sculpted as distance fields with horror studio lighting.</p>
             </div>
           </article>
 
           <!-- Void Fox -->
-          <article class="work-card" data-switcher>
-            <div class="card-media">
-              <img class="switcher-img" src="assets/img/voidfox_hero.jpg" alt="Void Fox Stud-Voxel Creature" data-lightbox-dynamic />
-              <span class="media-badge">Stud-Voxel · Roblox ≤20k Tris</span>
-              <button class="zoom-btn" aria-label="Inspect full resolution" data-zoom-current>⤢</button>
+          <article class="gallery-item reveal" data-switcher>
+            <div class="gallery-frame">
+              <img class="switcher-img" src="assets/img/voidfox_hero.jpg" alt="Void Fox Stud-Voxel Creature" />
+              <span class="frame-tag">Stud-Voxel · Roblox ≤20k Tris</span>
+              <button class="zoom-pill" aria-label="Zoom Void Fox" data-zoom-current>⤢</button>
             </div>
-            <div class="card-body">
-              <div class="switcher-tabs" role="tablist">
-                <button class="tab-pill active" data-src="assets/img/voidfox_hero.jpg" data-cap="Void Fox — Wide 3/4 Hero Render">Hero 3/4</button>
-                <button class="tab-pill" data-src="assets/img/voidfox_face.jpg" data-cap="Void Fox — Face & Stud Detail Close-Up">Close-Up</button>
-                <button class="tab-pill" data-src="assets/img/voidfox_close.jpg" data-cap="Void Fox — Mid Hero Shot">Mid Shot</button>
-                <button class="tab-pill" data-src="assets/img/voidfox_back.jpg" data-cap="Void Fox — Back 3/4 View">Back</button>
-                <button class="tab-pill" data-src="assets/img/voidfox_ref.jpg" data-cap="Void Fox — Original Front Reference">Reference</button>
+            <div class="gallery-info">
+              <div class="switcher-bar">
+                <button class="seg-btn active" data-src="assets/img/voidfox_hero.jpg" data-cap="Void Fox — Wide 3/4 Hero Render">Hero</button>
+                <button class="seg-btn" data-src="assets/img/voidfox_face.jpg" data-cap="Void Fox — Face & Stud Detail Close-Up">Close-Up</button>
+                <button class="seg-btn" data-src="assets/img/voidfox_close.jpg" data-cap="Void Fox — Mid Hero Shot">Mid</button>
+                <button class="seg-btn" data-src="assets/img/voidfox_back.jpg" data-cap="Void Fox — Back 3/4 View">Back</button>
+                <button class="seg-btn" data-src="assets/img/voidfox_ref.jpg" data-cap="Void Fox — Original Front Reference" data-ref="true">Reference</button>
               </div>
               <h3>Void Fox</h3>
-              <p>Lihfolk stud-voxel creature built from flat turnaround art with faceted hulls, jagged fur sheets, emissive crystal eyes, and Roblox-ready mesh budgets.</p>
+              <p>Stud-voxel creature built from flat turnaround art with faceted hulls, jagged fur sheets, emissive crystal eyes, and Roblox-ready mesh budgets.</p>
             </div>
           </article>
 
           <!-- Water Dragon -->
-          <article class="work-card" data-switcher>
-            <div class="card-media">
-              <img class="switcher-img" src="assets/img/waterdragon_hero.jpg" alt="Water Dragon Underwater Render" data-lightbox-dynamic />
-              <span class="media-badge">Stylized SDF · Underwater Lookdev</span>
-              <button class="zoom-btn" aria-label="Inspect full resolution" data-zoom-current>⤢</button>
+          <article class="gallery-item reveal" data-switcher>
+            <div class="gallery-frame tall-frame">
+              <img class="switcher-img" src="assets/img/waterdragon_hero.jpg" alt="Water Dragon Underwater Render" />
+              <span class="frame-tag">Stylized SDF · Underwater Lookdev</span>
+              <button class="zoom-pill" aria-label="Zoom Water Dragon" data-zoom-current>⤢</button>
             </div>
-            <div class="card-body">
-              <div class="switcher-tabs" role="tablist">
-                <button class="tab-pill active" data-src="assets/img/waterdragon_hero.jpg" data-cap="Water Dragon — Underwater Hero Render">Hero Render</button>
-                <button class="tab-pill" data-src="assets/img/waterdragon_face.jpg" data-cap="Water Dragon — Portrait Close-Up">Face Close-Up</button>
-                <button class="tab-pill" data-src="assets/img/waterdragon_ref.jpg" data-cap="Water Dragon — 4-View Turnaround Reference">Reference Sheet</button>
+            <div class="gallery-info">
+              <div class="switcher-bar">
+                <button class="seg-btn active" data-src="assets/img/waterdragon_hero.jpg" data-cap="Water Dragon — Underwater Hero Render">Hero</button>
+                <button class="seg-btn" data-src="assets/img/waterdragon_face.jpg" data-cap="Water Dragon — Portrait Close-Up">Face</button>
+                <button class="seg-btn" data-src="assets/img/waterdragon_ref.jpg" data-cap="Water Dragon — 4-View Turnaround Reference" data-ref="true">Reference</button>
               </div>
               <h3>Water Dragon</h3>
-              <p>Organic aquatic creature sculpted from turnaround views with wet translucent fins, bioluminescent stripes, god rays, and subsurface shading.</p>
+              <p>Organic aquatic creature sculpted from turnaround views with translucent fins, bioluminescent markings, god rays, and wet subsurface shading.</p>
             </div>
           </article>
 
           <!-- Slenderman -->
-          <article class="work-card" data-switcher>
-            <div class="card-media">
-              <img class="switcher-img" src="assets/img/slender_hero.jpg" alt="Slenderman Voxel CSG Horror" data-lightbox-dynamic />
-              <span class="media-badge">Voxel CSG · Roblox ≤20k Tris</span>
-              <button class="zoom-btn" aria-label="Inspect full resolution" data-zoom-current>⤢</button>
+          <article class="gallery-item reveal" data-switcher>
+            <div class="gallery-frame tall-frame">
+              <img class="switcher-img" src="assets/img/slender_hero.jpg" alt="Slenderman Voxel CSG Horror" />
+              <span class="frame-tag">Voxel CSG · Roblox ≤20k Tris</span>
+              <button class="zoom-pill" aria-label="Zoom Slenderman" data-zoom-current>⤢</button>
             </div>
-            <div class="card-body">
-              <div class="switcher-tabs" role="tablist">
-                <button class="tab-pill active" data-src="assets/img/slender_hero.jpg" data-cap="Slenderman — Misty Forest Hero Render">Hero Render</button>
-                <button class="tab-pill" data-src="assets/img/slender_ref.jpg" data-cap="Slenderman — Turnaround Reference Sheet">Reference Sheet</button>
+            <div class="gallery-info">
+              <div class="switcher-bar">
+                <button class="seg-btn active" data-src="assets/img/slender_hero.jpg" data-cap="Slenderman — Misty Forest Hero Render">Hero</button>
+                <button class="seg-btn" data-src="assets/img/slender_ref.jpg" data-cap="Slenderman — Turnaround Reference Sheet" data-ref="true">Reference</button>
               </div>
               <h3>Slenderman</h3>
-              <p>Orthogonal voxel-CSG character with crisp mitered ink outlines, pixel-exact atlas textures, articulated voxel tentacles, and misty forest key art.</p>
+              <p>Orthogonal voxel-CSG build with mitered ink outlines, pixel-exact atlas textures, articulated tentacles, and atmospheric forest key art.</p>
             </div>
           </article>
 
           <!-- Gaster Blaster -->
-          <article class="work-card" data-switcher>
-            <div class="card-media">
-              <img class="switcher-img" src="assets/img/gaster_hero.jpg" alt="Gaster Blaster Stylized Skull" data-lightbox-dynamic />
-              <span class="media-badge">Hard-Surface · Roblox ≤20k Tris</span>
-              <button class="zoom-btn" aria-label="Inspect full resolution" data-zoom-current>⤢</button>
+          <article class="gallery-item wide-item reveal" data-switcher>
+            <div class="gallery-frame wide-frame">
+              <img class="switcher-img" src="assets/img/gaster_hero.jpg" alt="Gaster Blaster Stylized Skull" />
+              <span class="frame-tag">Hard-Surface · Roblox ≤20k Tris</span>
+              <button class="zoom-pill" aria-label="Zoom Gaster Blaster" data-zoom-current>⤢</button>
             </div>
-            <div class="card-body">
-              <div class="switcher-tabs" role="tablist">
-                <button class="tab-pill active" data-src="assets/img/gaster_hero.jpg" data-cap="Gaster Blaster — Stylized Skull Hero Render">Hero Render</button>
+            <div class="gallery-info">
+              <div class="switcher-bar">
+                <button class="seg-btn active" data-src="assets/img/gaster_hero.jpg" data-cap="Gaster Blaster — Stylized Skull Hero Render">Hero Render</button>
               </div>
               <h3>Gaster Blaster</h3>
               <p>Curved hard-surface skull shell with recessed socket cutouts, glowing violet eye core, and clean game-ready topology on a stud showcase pedestal.</p>
@@ -241,179 +258,126 @@
       </div>
     </section>
 
-    <!-- Section 2: Multi-Style Modeling & Animations -->
-    <section id="animations" class="section section-alt">
+    <!-- Section 02: Multi-Style Modeling & Animations (Theater Band) -->
+    <section id="animations" class="section theater-band">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="eyebrow">02 / MULTI-STYLE RIGS &amp; MOTION</div>
-            <h2>Multi-Style Modeling &amp; Animations</h2>
-          </div>
-          <p class="section-sub">
-            One shared creature spec compiled into three distinct art styles (Voxel, Low-Poly Stylized, Realistic PBR) with looping R15 animations — plus semi 1:1 video-tracked creature motion exported to Roblox.
-          </p>
+        <div class="section-header reveal">
+          <span class="sec-index">02 / MULTI-STYLE RIGS &amp; MOTION</span>
+          <h2>Multi-Style Modeling &amp; Animations</h2>
+          <p>One shared spec compiled into Voxel, Low-Poly Stylized, and Realistic PBR with synced R15 loops — plus semi 1:1 video-tracked creature motion exported straight to Roblox.</p>
         </div>
 
-        <div class="two-col-showcase">
-          <!-- Phoenix 3-Style + Animation Reel -->
-          <article class="media-panel" id="phoenix-panel">
-            <div class="panel-header">
-              <div>
-                <div class="badge-row">
-                  <span class="badge accent">3 Art Styles · 1 Spec</span>
-                  <span class="badge">R15 Rigged · ≤20k Tris</span>
-                </div>
-                <h3>Phoenix — Voxel · Low-Poly · Realistic PBR</h3>
-              </div>
+        <!-- Phoenix Cinema Row -->
+        <div class="cinema-row reveal" id="phoenix-panel">
+          <div class="cinema-screen">
+            <video id="phoenix-video" autoplay loop muted playsinline controls poster="assets/img/phoenix_stand.jpg">
+              <source src="assets/video/phoenix_fly.mp4" type="video/mp4" />
+            </video>
+            <img id="phoenix-still" class="hidden" src="assets/img/phoenix_stand.jpg" alt="Phoenix 3-Style Comparison" />
+          </div>
+          <div class="cinema-meta">
+            <span class="tag-line">3 ART STYLES · 1 SPEC · R15 RIGGED</span>
+            <h3>Phoenix — Voxel · Low-Poly · Realistic PBR</h3>
+            <p>All three art styles share identical joint proportions and R15 bone hierarchies so idle, flight, and feeding loops play identically across every style.</p>
+            <div class="switcher-bar">
+              <button class="seg-btn active" data-phoenix="video" data-src="assets/video/phoenix_fly.mp4">Fly Loop</button>
+              <button class="seg-btn" data-phoenix="video" data-src="assets/video/phoenix_idle.mp4">Idle Loop</button>
+              <button class="seg-btn" data-phoenix="video" data-src="assets/video/phoenix_eat.mp4">Eat Loop</button>
+              <button class="seg-btn" data-phoenix="image" data-src="assets/img/phoenix_stand.jpg" data-cap="Phoenix — Voxel vs Low-Poly Stylized vs Realistic PBR (Standing)">Standing Still</button>
+              <button class="seg-btn" data-phoenix="image" data-src="assets/img/phoenix_fly.jpg" data-cap="Phoenix — Voxel vs Low-Poly Stylized vs Realistic PBR (Mid-Flight)">Flight Still</button>
             </div>
+          </div>
+        </div>
 
-            <div class="stage-box">
-              <video id="phoenix-video" autoplay loop muted playsinline controls poster="assets/img/phoenix_stand.jpg">
-                <source src="assets/video/phoenix_fly.mp4" type="video/mp4" />
-              </video>
-              <img id="phoenix-still" class="hidden" src="assets/img/phoenix_stand.jpg" alt="Phoenix 3-Style Comparison" data-lightbox-dynamic />
-            </div>
+        <hr class="hairline" />
 
-            <div class="mode-bar" role="tablist" aria-label="Phoenix views">
-              <button class="tab-pill active" data-phoenix="video" data-src="assets/video/phoenix_fly.mp4">Fly Loop</button>
-              <button class="tab-pill" data-phoenix="video" data-src="assets/video/phoenix_idle.mp4">Idle Loop</button>
-              <button class="tab-pill" data-phoenix="video" data-src="assets/video/phoenix_eat.mp4">Eat Loop</button>
-              <button class="tab-pill" data-phoenix="image" data-src="assets/img/phoenix_stand.jpg" data-cap="Phoenix — Voxel vs Low-Poly Stylized vs Realistic PBR (Standing)">Standing Still</button>
-              <button class="tab-pill" data-phoenix="image" data-src="assets/img/phoenix_fly.jpg" data-cap="Phoenix — Voxel vs Low-Poly Stylized vs Realistic PBR (Mid-Flight)">Flight Still</button>
-            </div>
-            <p class="panel-desc">
-              All three styles share identical joint proportions and R15 bone hierarchies, enabling synchronized idle, flight, and feeding animation loops across voxel, stylized, and PBR pipelines.
-            </p>
-          </article>
-
-          <!-- Semi 1:1 Dragon Motion Copy -->
-          <article class="media-panel">
-            <div class="panel-header">
-              <div>
-                <div class="badge-row">
-                  <span class="badge cyan">Semi 1:1 Animation</span>
-                  <span class="badge">KeyframeSequence / .rbxmx</span>
-                </div>
-                <h3>Serpentine Dragon — Video Motion Tracking</h3>
-              </div>
-            </div>
-
-            <div class="stage-box">
-              <video autoplay loop muted playsinline controls>
-                <source src="assets/video/dragon_motion.mp4" type="video/mp4" />
-              </video>
-            </div>
-
-            <p class="panel-desc">
-              Creature movement extracted directly from reference video using spine-curve tracking and parallel-transport roll unwrapping, stacked side-by-side against the source clip and exported straight to Roblox keyframes.
-            </p>
-          </article>
+        <!-- Serpentine Dragon Row (flipped for visual rhythm) -->
+        <div class="cinema-row reverse reveal">
+          <div class="cinema-screen">
+            <video autoplay loop muted playsinline controls>
+              <source src="assets/video/dragon_motion.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="cinema-meta">
+            <span class="tag-line cyan-text">SEMI 1:1 ANIMATION · KEYFRAMESEQUENCE / .RBXMX</span>
+            <h3>Serpentine Dragon — Video Motion Tracking</h3>
+            <p>Creature movement extracted from reference video via spine-curve tracking and parallel-transport roll unwrapping, stacked directly against the source clip and exported to Roblox keyframes.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Section 3: 1:1 VFX & Cutscenes -->
+    <!-- Section 03: 1:1 VFX & Cutscenes -->
     <section id="vfx" class="section">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="eyebrow">03 / ABILITY EFFECTS &amp; CINEMATICS</div>
-            <h2>1:1 VFX &amp; Cutscenes</h2>
-          </div>
-          <p class="section-sub">
-            Frame-timed anime ability replication built in both native Roblox Studio (Beams, cubic-Bezier rings, Luau sequencing) and Blender Cycles for high-impact cutscenes.
-          </p>
+        <div class="section-header reveal">
+          <span class="sec-index">03 / ABILITY EFFECTS &amp; CINEMATICS</span>
+          <h2>1:1 VFX &amp; Cutscenes</h2>
+          <p>Frame-timed anime ability replication built natively in Roblox Studio and in Blender Cycles for high-impact cutscenes.</p>
         </div>
 
-        <div class="two-col-showcase">
-          <!-- Studio Native 1:1 VFX -->
-          <article class="media-panel">
-            <div class="panel-header">
-              <div>
-                <div class="badge-row">
-                  <span class="badge accent">Roblox Studio Native</span>
-                  <span class="badge">1:1 Ability VFX</span>
-                </div>
-                <h3>Magical Splash Flare — Studio Native VFX</h3>
-              </div>
-            </div>
-
-            <div class="stage-box">
+        <div class="vfx-duet">
+          <div class="vfx-column reveal">
+            <div class="cinema-screen">
               <video autoplay loop muted playsinline controls>
                 <source src="assets/video/splash_flare_studio.mp4" type="video/mp4" />
               </video>
             </div>
-
-            <div class="panel-footer">
-              <p class="panel-desc">
-                Real-time Roblox Studio build using Beam-as-billboard flares, cubic-Bezier energy rings, impact-frame flash, and expanding shockwave dome timed to the reference beat sheet.
-              </p>
-              <button class="btn btn-secondary" data-lightbox="assets/img/splash_studio_cmp.jpg" data-caption="Magical Splash Flare — Frame-by-Frame Reference vs. Roblox Studio Native VFX">
-                View Frame-by-Frame Comparison
+            <div class="vfx-caption">
+              <span class="tag-line">ROBLOX STUDIO NATIVE · 1:1 ABILITY VFX</span>
+              <h3>Magical Splash Flare — Studio Native</h3>
+              <p>Real-time Studio build using Beam-as-billboard flares, cubic-Bezier energy rings, black impact-frame flash, and expanding shockwave dome.</p>
+              <button class="text-btn" data-lightbox="assets/img/splash_studio_cmp.jpg" data-caption="Magical Splash Flare — Frame-by-Frame Reference vs. Roblox Studio Native VFX">
+                View Frame-by-Frame Comparison <span>→</span>
               </button>
             </div>
-          </article>
+          </div>
 
-          <!-- Blender Cycles Cutscene -->
-          <article class="media-panel">
-            <div class="panel-header">
-              <div>
-                <div class="badge-row">
-                  <span class="badge cyan">Blender Cycles</span>
-                  <span class="badge">1:1 Cutscene</span>
-                </div>
-                <h3>Magical Splash Flare — Cycles Cutscene</h3>
-              </div>
-            </div>
-
-            <div class="stage-box">
+          <div class="vfx-column reveal">
+            <div class="cinema-screen">
               <video autoplay loop muted playsinline controls>
                 <source src="assets/video/splash_flare_cutscene.mp4" type="video/mp4" />
               </video>
             </div>
-
-            <div class="panel-footer">
-              <p class="panel-desc">
-                Full volumetric cutscene version featuring R6 character staging, camera shake, black-and-white impact frame, energy dome lightning, and shatter-shard finale.
-              </p>
-              <button class="btn btn-secondary" data-lightbox="assets/img/splash_cycles_cmp.jpg" data-caption="Magical Splash Flare — Frame-by-Frame Reference vs. Cycles Cutscene">
-                View Frame-by-Frame Comparison
+            <div class="vfx-caption">
+              <span class="tag-line cyan-text">BLENDER CYCLES · 1:1 CUTSCENE</span>
+              <h3>Magical Splash Flare — Cycles Cutscene</h3>
+              <p>Full volumetric cutscene staging with R6 character silhouette, camera shake, impact-frame flash, energy dome lightning, and shatter-shard finale.</p>
+              <button class="text-btn" data-lightbox="assets/img/splash_cycles_cmp.jpg" data-caption="Magical Splash Flare — Frame-by-Frame Reference vs. Cycles Cutscene">
+                View Frame-by-Frame Comparison <span>→</span>
               </button>
             </div>
-          </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Section 4: Game UI -->
-    <section id="ui" class="section section-alt">
+    <!-- Section 04: Game UI & HUD Suite -->
+    <section id="ui" class="section theater-band">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="eyebrow">04 / INTERFACE &amp; HUD DESIGN</div>
-            <h2>Game UI &amp; HUD Suite</h2>
-          </div>
-          <p class="section-sub">
-            Cohesive, high-readability Roblox UI with custom stud/pixel iconography, bold cartoon outlines, rarity color coding, and studio-ready screen layouts.
-          </p>
+        <div class="section-header reveal">
+          <span class="sec-index">04 / INTERFACE &amp; HUD DESIGN</span>
+          <h2>Game UI &amp; HUD Suite</h2>
+          <p>Cohesive, high-readability Roblox UI with custom stud/pixel iconography, bold cartoon outlines, rarity coding, and production-ready screen layouts.</p>
         </div>
 
-        <div class="ui-showcase">
-          <div class="ui-tabs" role="tablist" aria-label="UI Screens">
-            <button class="tab-pill active" data-ui-src="assets/img/ui_main_hud.jpg" data-ui-title="Main HUD" data-ui-desc="In-world HUD with currency counters, quick-nav action grid, plot teleport, and power trigger.">Main HUD</button>
-            <button class="tab-pill" data-ui-src="assets/img/ui_hook_shop.jpg" data-ui-title="Grapple Shop" data-ui-desc="Tiered monetization & gear shop featuring sunburst rarity cards, value badges, and gift/pass tabs.">Grapple Shop</button>
-            <button class="tab-pill" data-ui-src="assets/img/ui_beast_index.jpg" data-ui-title="Beast Index" data-ui-desc="Biome-grouped collection book with pixel art headers, completion progress, and silhouette discovery states.">Beast Index</button>
-            <button class="tab-pill" data-ui-src="assets/img/ui_beast_pen.jpg" data-ui-title="My Beasts Inventory" data-ui-desc="Equip/favorite/lock inventory manager with rarity badges, income rates, and one-click Equip Best.">My Beasts</button>
-            <button class="tab-pill" data-ui-src="assets/img/ui_daily_rewards.jpg" data-ui-title="Daily Rewards" data-ui-desc="7-day retention streak calendar with claimed states, active countdown timer, and Day 7 grand prize highlight.">Daily Rewards</button>
-            <button class="tab-pill" data-ui-src="assets/img/ui_training.jpg" data-ui-title="Treadmill & Rebirth" data-ui-desc="Current-vs-next tier upgrade comparison with live cost progress bar and rebirth multiplier action.">Training &amp; Rebirth</button>
-            <button class="tab-pill" data-ui-src="assets/img/ui_swing_power.jpg" data-ui-title="Swing Power Meter" data-ui-desc="Compact HUD overlay showing segmented charge meter and predicted landing zone.">Swing Power</button>
+        <div class="ui-theater reveal">
+          <div class="ui-dock" role="tablist" aria-label="UI Screens">
+            <button class="seg-btn active" data-ui-src="assets/img/ui_main_hud.jpg" data-ui-title="Main HUD" data-ui-desc="In-world HUD with currency counters, quick-nav action grid, plot teleport, and power trigger.">Main HUD</button>
+            <button class="seg-btn" data-ui-src="assets/img/ui_hook_shop.jpg" data-ui-title="Grapple Shop" data-ui-desc="Tiered monetization & gear shop featuring sunburst rarity cards, value badges, and gift/pass tabs.">Grapple Shop</button>
+            <button class="seg-btn" data-ui-src="assets/img/ui_beast_index.jpg" data-ui-title="Beast Index" data-ui-desc="Biome-grouped collection book with pixel art headers, completion progress, and silhouette discovery states.">Beast Index</button>
+            <button class="seg-btn" data-ui-src="assets/img/ui_beast_pen.jpg" data-ui-title="My Beasts Inventory" data-ui-desc="Equip/favorite/lock inventory manager with rarity badges, income rates, and one-click Equip Best.">My Beasts</button>
+            <button class="seg-btn" data-ui-src="assets/img/ui_daily_rewards.jpg" data-ui-title="Daily Rewards" data-ui-desc="7-day retention streak calendar with claimed states, active countdown timer, and Day 7 grand prize.">Daily Rewards</button>
+            <button class="seg-btn" data-ui-src="assets/img/ui_training.jpg" data-ui-title="Treadmill & Rebirth" data-ui-desc="Current-vs-next tier upgrade comparison with live cost progress bar and rebirth multiplier action.">Training &amp; Rebirth</button>
+            <button class="seg-btn" data-ui-src="assets/img/ui_swing_power.jpg" data-ui-title="Swing Power Meter" data-ui-desc="Compact HUD overlay showing segmented charge meter and predicted landing zone.">Swing Power</button>
           </div>
 
-          <div class="ui-stage">
-            <img id="ui-preview-img" src="assets/img/ui_main_hud.jpg" alt="Main HUD UI Screen" data-lightbox-dynamic />
-            <button class="zoom-btn" aria-label="Inspect UI full resolution" id="ui-zoom-btn">⤢</button>
+          <div class="ui-viewport">
+            <img id="ui-preview-img" src="assets/img/ui_main_hud.jpg" alt="Main HUD UI Screen" />
+            <button class="zoom-pill" aria-label="Inspect UI full resolution" id="ui-zoom-btn">⤢</button>
           </div>
-          <div class="ui-caption-bar">
+
+          <div class="ui-footer-bar">
             <strong id="ui-preview-title">Main HUD</strong>
             <span id="ui-preview-desc">In-world HUD with currency counters, quick-nav action grid, plot teleport, and power trigger.</span>
           </div>
@@ -421,25 +385,18 @@
       </div>
     </section>
 
-    <!-- Section 5: Coding & Full-Game Blueprints -->
+    <!-- Section 05: Coding & Genre Engines (Open Editorial Spec Sheet) -->
     <section id="coding" class="section">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="eyebrow">05 / ENGINEERING &amp; GAME ARCHITECTURE</div>
-            <h2>Coding &amp; Genre Engines</h2>
-          </div>
-          <p class="section-sub">
-            Production-ready, server-authoritative <code>--!strict</code> Luau systems backed by 14 complete genre blueprints, 11 additional design playbooks, and 76 vendored open-source libraries.
-          </p>
+        <div class="section-header reveal">
+          <span class="sec-index">05 / ENGINEERING &amp; GAME ARCHITECTURE</span>
+          <h2>Coding &amp; Genre Systems</h2>
+          <p>Server-authoritative <code>--!strict</code> Luau architecture backed by 14 complete genre engines, 11 design playbooks, and 76 integrated open-source libraries.</p>
         </div>
 
-        <div class="coding-grid">
-          <div class="code-card">
-            <div class="card-top">
-              <span class="badge accent">14 Full Blueprints</span>
-              <h3>Ready Luau Genre Engines</h3>
-            </div>
+        <div class="spec-sheet reveal">
+          <div class="spec-col">
+            <span class="tag-line">14 FULL BLUEPRINTS · READY LUAU CODE</span>
             <ol class="genre-list">
               <li>Simulator (pets, hatching, clicker)</li>
               <li>Tycoon</li>
@@ -458,12 +415,9 @@
             </ol>
           </div>
 
-          <div class="code-card">
-            <div class="card-top">
-              <span class="badge cyan">11 Playbooks + Core Stack</span>
-              <h3>Additional Genres &amp; Production Systems</h3>
-            </div>
-            <div class="playbook-tags">
+          <div class="spec-col">
+            <span class="tag-line cyan-text">11 ADDITIONAL PLAYBOOKS &amp; CORE STACK</span>
+            <div class="inline-tags">
               <span>Shooters (FPS/TPS)</span>
               <span>Battle Royale</span>
               <span>Zombie Wave Co-op</span>
@@ -477,13 +431,53 @@
               <span>Naval / Open Sea</span>
             </div>
 
-            <div class="stack-divider"></div>
+            <div class="spec-notes">
+              <div>
+                <strong>Server-Authoritative Luau</strong>
+                <p>Every module written in <code>--!strict</code> with full remote argument validation and exploit hardening.</p>
+              </div>
+              <div>
+                <strong>Production Systems</strong>
+                <p>Data persistence, combat hitboxes, IK &amp; cutscenes, economy/FTUE loops, and live-ops pipelines.</p>
+              </div>
+              <div>
+                <strong>76 Vendored Libraries</strong>
+                <p>Battle-tested open-source Roblox modules integrated for fast, reliable shipping.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            <ul class="stack-list">
-              <li><strong>Server-Authoritative Luau:</strong> Every module written in <code>--!strict</code> with full remote argument validation and exploit hardening.</li>
-              <li><strong>Core Systems Library:</strong> Data persistence, combat hitboxes, IK &amp; cutscenes, economy/FTUE loops, and live-ops pipelines.</li>
-              <li><strong>76 Vendored Libraries:</strong> Curated open-source Roblox modules integrated for instant zero-friction shipping.</li>
-            </ul>
+    <!-- Section 06: Paid Commissions & Pricing -->
+    <section id="commissions" class="section pricing-band">
+      <div class="container">
+        <div class="pricing-inner reveal">
+          <div class="pricing-left">
+            <span class="sec-index">06 / COMMISSIONS &amp; RATES</span>
+            <h2>Paid Work Only.<br /><span class="gradient-text">Minimum $30–$50 USD.</span></h2>
+            <p>
+              All 3D models, 1:1 replicas, animations, VFX, cutscenes, UI suites, and Luau systems are paid commissions. Final pricing scales with complexity, detail level, and deliverables.
+            </p>
+          </div>
+          <div class="pricing-right">
+            <div class="rate-row">
+              <span>Minimum Project / Asset</span>
+              <strong>$30 – $50+ USD</strong>
+            </div>
+            <div class="rate-row">
+              <span>Deliverables</span>
+              <strong>Pictures First · Roblox-Ready on Request</strong>
+            </div>
+            <div class="rate-row">
+              <span>Scope Covered</span>
+              <strong>1:1 &amp; Regular 3D · Anim · VFX · Cutscenes · UI · Luau</strong>
+            </div>
+            <div class="rate-row">
+              <span>Payment Terms</span>
+              <strong>Paid Only (No Free / Rev-Share)</strong>
+            </div>
           </div>
         </div>
       </div>
@@ -492,11 +486,8 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div class="brand">
-        <span class="brand-dot"></span>
-        <span>THE ULTRON VAULT</span>
-      </div>
-      <p>Curated High-Quality Portfolio · 1:1 Modeling · Animations · VFX · Cutscenes · UI · Strict Luau</p>
+      <span>Roblox Production Archive · Paid Commissions ($30–$50+ Min)</span>
+      <span class="footer-credit">Built with the Ultron Vault pipeline</span>
     </div>
   </footer>
 
